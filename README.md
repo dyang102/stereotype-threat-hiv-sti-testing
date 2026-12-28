@@ -20,7 +20,7 @@ The program uses dataset `0001`, **Generations Wave 1 Public-Use Data**, from IC
 
 Meyer, Ilan H. *Generations: A Study of the Life and Health of LGB People in a Changing Society, United States, 2016-2019*. Inter-university Consortium for Political and Social Research [distributor], 2023-01-05. [doi:10.3886/ICPSR37166.v2](https://doi.org/10.3886/ICPSR37166.v2)
 
-Obtain the SPSS file directly from ICPSR under the applicable terms. The repository contains code and documentation. Keep the survey file and the generated results on your computer. [ICPSR terms of use](https://www.icpsr.umich.edu/sites/icpsr/about/policies/terms-of-use)
+Obtain the SPSS file directly from ICPSR under the applicable terms. [ICPSR terms of use](https://www.icpsr.umich.edu/sites/icpsr/about/policies/terms-of-use)
 
 ## Reproduce locally
 
