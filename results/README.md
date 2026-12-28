@@ -8,7 +8,7 @@ These tables and the figure come from the local Generations Wave 1 public-use an
 | [`paired_response_patterns.csv`](paired_response_patterns.csv) | Joint responses for 1,426 respondents with applicable answers. The HIV category for testing only if at risk is displayed separately. |
 | [`primary_sample_patterns.csv`](primary_sample_patterns.csv) | The four joint patterns for the 1,017 primary model respondents. `1` indicates testing at least about annually. |
 | [`models.csv`](models.csv) | The primary estimate, component estimates, discordance estimates, and all 11 sensitivity checks. |
-| [`adjusted_gap_curve.webp`](adjusted_gap_curve.webp) and [`adjusted_gap_curve.csv`](adjusted_gap_curve.csv) | The fitted gap across the observed threat scores and the pointwise intervals used for the figure. |
+| [`adjusted_gap_curve.webp`](adjusted_gap_curve.png) and [`adjusted_gap_curve.csv`](adjusted_gap_curve.csv) | The fitted gap across the observed threat scores and the pointwise intervals used for the figure. |
 | [`interaction_tests.csv`](interaction_tests.csv) | Model sample sizes and joint Wald tests for race and ethnicity, gender, and disclosure to healthcare providers. `p_holm` adjusts for the three tests. |
 | [`interaction_slopes.csv`](interaction_slopes.csv) | Threat slopes and nominal confidence intervals for the supported groups. `model_n` is the total for the interaction model, rather than a count for a single group. |
 
