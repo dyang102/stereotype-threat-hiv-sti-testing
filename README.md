@@ -50,5 +50,3 @@ Start with `sample_flow.csv` in `results_private`. In `models.csv`, find `primar
 ## What the design can tell us
 
 The analysis can estimate associations among respondents from the sampled cohorts who supplied classifiable answers. Threat and testing were reported in the same survey wave, so their temporal order is unclear. The intervals use HC3 robust standard errors with a t reference as an approximation for the weighted model.
-
-AI assistance was used to develop and document the analysis workflow. The project author ran the analysis locally using the Wave 1 public-use file.
