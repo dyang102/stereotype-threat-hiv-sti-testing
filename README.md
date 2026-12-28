@@ -1,6 +1,6 @@
 # Healthcare Stereotype Threat and the Gap Between HIV and Other STI Testing
 
-People who worry about being stereotyped in healthcare may have different experiences seeking different kinds of care. This project asks whether that concern is associated with a difference in how often the same person reports getting tested for HIV and for other sexually transmitted infections (STIs). I used paired answers from Wave 1 of the U.S. Generations Study and compared both behaviors at a common threshold of about once a year.
+People who worry about being stereotyped in healthcare may have different experiences seeking different kinds of care. This project is meant to examine whether this concern is associated with a difference in how often an individual reports getting tested for HIV and for other sexually transmitted infections (STIs). I used paired answers from Wave 1 of the U.S. Generations Study and compared both behaviors at a common threshold of about once a year.
 
 **The clearest finding was how often the two answers agreed at that threshold.** Among the 1,017 respondents in the primary analysis, 91.6% by survey weight fell on the same side of the cutoff for both types of testing. The association between stereotype threat and the direction of the testing gap was small in the primary model and uncertain. For each one-point higher threat score, the HIV-minus-other-STI gap was estimated to be **0.71 percentage points lower** (95% CI −2.65 to +1.23 percentage points).
 
