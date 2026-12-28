@@ -91,5 +91,3 @@ Compare `primary_complete_cases` in `sample_flow.csv` and the `primary_adjusted`
 
 **Data citation**  
 Meyer, Ilan H. *Generations: A Study of the Life and Health of LGB People in a Changing Society, United States, 2016-2019*. Inter-university Consortium for Political and Social Research [distributor], 2023-01-05. [doi:10.3886/ICPSR37166.v2](https://doi.org/10.3886/ICPSR37166.v2)
-
-AI assistance was used to develop and document the analysis workflow. The project author ran the analysis locally using the Wave 1 public-use file.
