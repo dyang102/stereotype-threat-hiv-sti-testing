@@ -45,7 +45,7 @@ In the primary sample, **47.6%** reached the HIV testing threshold and **48.8%**
 
 Both component estimates were positive, and the estimated difference was slightly larger for other-STI testing. Their difference gives the negative primary estimate. All three intervals include zero. The evidence therefore leaves open whether the gap shifts in either direction and whether either testing behavior is associated with threat on its own. An additional model estimated a +0.66 percentage point difference in the probability of disagreeing at the cutoff in **either** direction (95% CI −1.23 to +2.55). This checks a different question from the signed gap. [Full model estimates](results/models.csv)
 
-![Fitted HIV minus other-STI testing gap by stereotype threat score, with a shaded pointwise 95% confidence interval](results/adjusted_gap_curve.webp)
+![Fitted HIV minus other-STI testing gap by stereotype threat score, with a shaded pointwise 95% confidence interval](results/adjusted_gap_curve.png)
 
 *Figure 1. The line is the fitted gap at each threat score with demographics held at the weighted mix of the primary sample. The shaded area gives a pointwise 95% confidence interval for the fitted gap. It describes uncertainty in the line’s height at each score. The table above gives the interval for its slope.* [Figure values](results/adjusted_gap_curve.csv)
 
